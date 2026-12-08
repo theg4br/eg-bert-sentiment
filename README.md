@@ -33,7 +33,7 @@ The held-out test results below are recorded in the notebook's classification re
 | Positive | 94.34% | 95.19% | 94.77% | 4,640 |
 | Macro average | 95.01% | 93.66% | 94.26% | 9,900 |
 
-The selected checkpoint achieved **94.65% validation accuracy** and **94.63% validation macro-F1**. See [training_history.json](training_history.json) for per-epoch metrics.
+The selected checkpoint achieved **94.65% validation accuracy** and **94.63% validation macro-F1**. See [training_history.json](reports/training/training_history.json) for per-epoch metrics.
 
 ## Predictions
 
@@ -94,7 +94,7 @@ src/eg_bert_sentiment/
 └── core/                  # Runtime configuration
 tests/                     # API tests and Docker E2E coverage
 docs/                      # Design, operations, and image assets
-training_history.json      # Training and validation metrics
+reports/training/          # Training and validation metrics
 ```
 
 ## Tests
