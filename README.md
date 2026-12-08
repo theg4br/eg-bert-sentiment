@@ -51,9 +51,11 @@ These examples show different predictions for insulting language and emphatic pr
 
 The service loads the local model once per process and returns sentiment, confidence, and per-class probabilities.
 
-Start with Docker:
+With Git LFS installed, download the model weights and start with Docker:
 
 ```bash
+git lfs install
+git lfs pull
 docker compose up --build
 ```
 

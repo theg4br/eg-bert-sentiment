@@ -10,5 +10,7 @@ Set `EG_BERT_MODEL_PATH` to the directory containing `config.json`, `model.safet
 
 ## Deployment notes
 
+Model weights (`*.safetensors`) are stored with Git LFS. Install Git LFS and run `git lfs pull` after cloning, before starting the service or building Docker images. Run `git lfs fsck` to verify local model objects. CI checkouts must also fetch LFS objects.
+
 The image contains the model artifact and starts in offline Transformers mode. The API requirements use the CPU-only PyTorch wheel so the default image does not download CUDA runtimes. Allocate enough image and disk space for the roughly 543 MB model weights plus the PyTorch runtime. Use a platform health check against `/health/ready` so traffic is sent only after model loading completes.
 
