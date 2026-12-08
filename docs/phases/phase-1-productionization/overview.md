@@ -12,6 +12,7 @@ Expose the fine-tuned Egyptian Arabic sentiment model as a reproducible, observa
 - Add liveness and readiness health checks.
 - Package the service in Docker for deployment on any Docker-compatible platform.
 - Add automated API tests and operational documentation.
+- Explain the model architecture, fine-tuning procedure, recorded validation/test results, and service workflow in the README with the supplied image assets.
 
 ## Acceptance criteria
 
