@@ -15,11 +15,23 @@ The API applies the same `ArabertPreprocessor` used during training and keeps th
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-pip install -r requirements-api.txt
-uvicorn app.main:app --reload
+pip install -r requirements-dev.txt
+uvicorn eg_bert_sentiment.api.app:app --app-dir src --reload
 ```
 
 The model files are loaded locally from `models/eg-bert-sentiment`. Override the path with `EG_BERT_MODEL_PATH` when needed.
+
+## Project structure
+
+```text
+src/eg_bert_sentiment/
+├── api/       # FastAPI application and request/response schemas
+├── core/      # Runtime configuration
+└── ml/        # AraBERT preprocessing and model inference
+models/        # Fine-tuned local model artifacts
+tests/         # Unit/API tests and Docker E2E test
+docs/          # Phase, API, and operational documentation
+```
 
 ## Run with Docker
 
@@ -57,4 +69,12 @@ All settings use the `EG_BERT_` prefix:
 ```bash
 pytest -q
 ```
+
+The end-to-end test builds the Docker image, starts the real service, waits for model readiness, and exercises both prediction endpoints:
+
+```bash
+pytest -m e2e -q
+```
+
+For a faster local iteration when a compatible runtime image already exists, set `E2E_BUILD=0` and point `E2E_IMAGE` to it.
 

@@ -21,3 +21,10 @@ Each prediction returns the original text, one of `negative`, `neutral`, or `pos
 - The API reads local artifacts only; deployment does not depend on Hugging Face availability at runtime.
 - The batch endpoint uses a bounded request size to prevent unbounded memory use.
 
+## Code organization
+
+- `src/eg_bert_sentiment/api` owns the HTTP application and Pydantic contracts.
+- `src/eg_bert_sentiment/core` owns environment-backed settings.
+- `src/eg_bert_sentiment/ml` owns model loading, AraBERT preprocessing, and inference.
+- `tests/e2e` validates the built container through its public HTTP surface.
+

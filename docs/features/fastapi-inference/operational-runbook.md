@@ -2,7 +2,7 @@
 
 ## Local checks
 
-Run `pytest -q` before building the image. Start the service with Docker Compose and verify `/health/live`, `/health/ready`, and `/docs`.
+Run `pytest -q` before building the image. Run `pytest -m e2e -q` to build the image, start the real container, wait for model readiness, and exercise the API. Start the service with Docker Compose and verify `/health/live`, `/health/ready`, and `/docs`.
 
 ## Configuration
 
