@@ -2,9 +2,9 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, HTTPException, Request, status
 
-from app.config import Settings, get_settings
-from app.model import Prediction, Predictor, SentimentPredictor
-from app.schemas import (
+from eg_bert_sentiment.core.config import Settings, get_settings
+from eg_bert_sentiment.ml.predictor import Prediction, Predictor, SentimentPredictor
+from eg_bert_sentiment.api.schemas import (
     BatchPredictRequest,
     BatchPredictionResponse,
     PredictRequest,

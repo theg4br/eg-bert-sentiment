@@ -1,0 +1,8 @@
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = [
+    "e2e: tests the containerized service end to end",
+]
+addopts = "-m 'not e2e'"
+
