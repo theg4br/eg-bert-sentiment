@@ -80,7 +80,7 @@ For local development:
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements-dev.txt
-uvicorn eg_bert_sentiment.api.app:app --app-dir src --reload
+uvicorn api.app:app --app-dir src --reload
 ```
 
 Artifacts are loaded from `models/eg-bert-sentiment`. Docker runs on CPU by default. See the [API design](docs/features/fastapi-inference/api-design.md) and [operational runbook](docs/features/fastapi-inference/operational-runbook.md) for the response contract and deployment configuration.
@@ -90,7 +90,7 @@ Artifacts are loaded from `models/eg-bert-sentiment`. Docker runs on CPU by defa
 ```text
 notebooks/                 # Training and evaluation
 models/eg-bert-sentiment/   # Fine-tuned weights and tokenizer
-src/eg_bert_sentiment/
+src/
 ├── ml/                    # Preprocessing and inference
 ├── api/                   # FastAPI routes and schemas
 └── core/                  # Runtime configuration

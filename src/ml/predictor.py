@@ -2,7 +2,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Protocol
 
-from eg_bert_sentiment.core.config import Settings
+from core.config import Settings
 
 
 @dataclass(frozen=True)

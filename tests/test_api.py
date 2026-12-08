@@ -1,7 +1,7 @@
 from fastapi.testclient import TestClient
 
-from eg_bert_sentiment.api.app import create_app
-from eg_bert_sentiment.ml.predictor import Prediction
+from api.app import create_app
+from ml.predictor import Prediction
 
 
 class FakePredictor:

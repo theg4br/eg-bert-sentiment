@@ -9,7 +9,7 @@ The README identifies the base checkpoint and documents the project's fine-tunin
 - `notebooks/arabert-finetunnig.ipynb`: preprocessing, split sizes, training hyperparameters, checkpoint selection, and the saved held-out test classification report. The original notebook is preserved.
 - `reports/training/training_history.json`: per-epoch training accuracy, validation accuracy, validation loss, and validation macro-F1. It does not contain test metrics.
 - `models/eg-bert-sentiment/config.json`: encoder dimensions, vocabulary size, position capacity, classifier architecture, and label mapping.
-- `src/eg_bert_sentiment`: runtime preprocessing, token length, model loading, HTTP schemas, and service lifecycle.
+- `src`: runtime preprocessing, token length, model loading, HTTP schemas, and service lifecycle.
 - [AraBERT model card](https://huggingface.co/aubmindlab/bert-base-arabertv02): base-model identity, Arabic pretraining, vocabulary, and preprocessing guidance.
 - [FastAPI documentation](https://fastapi.tiangolo.com/): typed API validation and generated interactive API documentation.
 

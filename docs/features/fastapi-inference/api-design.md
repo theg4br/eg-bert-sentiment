@@ -23,8 +23,10 @@ Each prediction returns the original text, one of `negative`, `neutral`, or `pos
 
 ## Code organization
 
-- `src/eg_bert_sentiment/api` owns the HTTP application and Pydantic contracts.
-- `src/eg_bert_sentiment/core` owns environment-backed settings.
-- `src/eg_bert_sentiment/ml` owns model loading, AraBERT preprocessing, and inference.
+- `src/api` owns the HTTP application and Pydantic contracts.
+- `src/core` owns environment-backed settings.
+- `src/ml` owns model loading, AraBERT preprocessing, and inference.
 - `tests/e2e` validates the built container through its public HTTP surface.
+
+`src` is the Python import root, configured through `--app-dir src` locally, `PYTHONPATH=/app/src` in Docker, and pytest's `pythonpath` setting. The application entry point is `api.app:app`.
 
