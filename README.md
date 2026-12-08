@@ -6,12 +6,6 @@ EG-BERT fine-tunes [`aubmindlab/bert-base-arabertv02`](https://huggingface.co/au
 
 **Test accuracy: 94.21% · Test macro-F1: 94.26% · 9,900 test reviews**
 
-<p align="center">
-  <img src="docs/assets/bert-architecture.png" alt="Transformer encoder block: self-attention, feed-forward network, and residual connections" width="240">
-  <br>
-  <em>Transformer encoder block illustration.</em>
-</p>
-
 ## Fine-tuning
 
 The [training notebook](notebooks/arabert-finetunnig.ipynb) uses `eg-reviews.csv` from `engalaagabr/egyption-reviews-dataset`. Reviews are processed with `ArabertPreprocessor`, preserving emojis. Exact duplicate texts are removed before a stratified **80/10/10** split: **79,198 training**, **9,900 validation**, and **9,900 test** reviews.

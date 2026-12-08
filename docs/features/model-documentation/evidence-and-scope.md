@@ -19,6 +19,6 @@ The project documentation is in English, with Egyptian Arabic examples. Metrics 
 
 The README presents the project as **EG-BERT — Egyptian Arabic Sentiment Analysis**, with the model, fine-tuning, results, and contextual examples first. FastAPI is presented as the serving component. Repeated explanations, detailed epoch history, and operational implementation notes are omitted from the overview; the notebook, history file, API design, and runbook provide supporting detail. This editorial naming does not change the package or HTTP application metadata.
 
-The user-supplied images are stored without modification in `docs/assets`. The mascot displays at 60 pixels wide in the README. The encoder illustration displays at 240 pixels wide with a short caption identifying it as an illustration.
+The user-supplied images are stored without modification in `docs/assets`. Only the mascot is displayed in the README, at 60 pixels wide. The encoder illustration has been removed from the README at the user's request.
 
 The censored example `البرودكت دا ابن ***` illustrates ambiguity and contextual sentiment. Its label must come from the model response rather than an invented confidence or a rule that all profanity is negative. Service smoke-test predictions, when shown in the README, are observations from the local artifacts and default preprocessing, not dataset evaluation results.
