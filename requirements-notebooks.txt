@@ -1,0 +1,6 @@
+arabert
+pandas
+numpy
+torch
+scikit-learn
+transformers
