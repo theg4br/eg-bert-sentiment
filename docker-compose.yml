@@ -1,0 +1,10 @@
+services:
+  sentiment-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      EG_BERT_MODEL_PATH: /app/models/eg-bert-sentiment
+      EG_BERT_DEVICE: cpu
+    restart: unless-stopped
+

@@ -1,0 +1,14 @@
+.git/
+.gitignore
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tests/
+notebooks/
+data/
+docs/
+requirements-notebooks.txt
+training_history.json
+
